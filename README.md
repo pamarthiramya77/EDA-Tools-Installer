@@ -1,1 +1,1 @@
-pdk.sh
+openlaneinstall.sh
